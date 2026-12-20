@@ -2,7 +2,7 @@
   "scope": "语言服务协议（LSP）会话生命周期状态机，严格强制 initialize 先于文档请求、禁止重复初始化并在 shutdown 后拒绝非 exit 请求。",
   "domain": "3 种会话状态（未初始化/运行/已关闭）× 5 类 LSP 请求共 24 组协议转换校验。",
   "mutant": [
-    "    if st.phase == 0 && req != 1 {",
-    "    if st.phase == 0 && req == 99 {"
+    "        if req == 1 || req == 5 {",
+    "        if false && (req == 1 || req == 5) {"
   ]
 }
