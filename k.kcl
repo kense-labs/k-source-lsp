@@ -1,6 +1,6 @@
 package {
     name = "source_lsp"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0906 K 语言服务协议 (开发与运维 / 编程语言工具)"
