@@ -1,4 +1,4 @@
-namespace core;
+namespace source_lsp_core;
 
 import std;
 

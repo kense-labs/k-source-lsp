@@ -1,7 +1,7 @@
 namespace source_lsp;
 
 import std;
-import .internal.core;
+import .internal.source_lsp_core;
 
 // phase: 0=uninit, 1=ready, 2=shutting_down, 3=exited
 struct LspServer {
@@ -25,7 +25,7 @@ fn lsp_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn handle_request(st: LspServer&, req: i64) -> LspReply {
-    if !core::valid_req(req) {
+    if !source_lsp_core::valid_req(req) {
         return LspReply { ok: false, rc: 1, jsonrpc_err: -32601, phase_after: st.phase };
     }
     if st.phase == 0 && req != 1 {
