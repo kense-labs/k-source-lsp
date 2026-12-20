@@ -1,6 +1,6 @@
 # k-source-lsp
 
-K0906 · 语言服务协议 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0906 · 语言服务协议 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 语言服务协议（LSP）会话生命周期状态机，严格强制 initialize 先于文档请求、禁止重复初始化并在 shutdown 后拒绝非 exit 请求。
 
@@ -11,7 +11,7 @@ K0906 · 语言服务协议 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import source_lsp;`：
 
 ```sh
-k add kense-labs/k-source-lsp --version "^0.1.0"
+k add kense-labs/k-source-lsp --version "^0.1.1"
 k lock
 k audit
 ```
