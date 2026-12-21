@@ -16,7 +16,7 @@ struct LspReply {
     phase_after: i64  = 0,
 }
 
-fn lsp_diagnostic(rc: i64) -> const u8[:] {
+inline fn lsp_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unknown_lsp_method"; }
     if rc == 2 { return "server_not_initialized"; }
@@ -24,7 +24,7 @@ fn lsp_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn handle_request(st: LspServer&, req: i64) -> LspReply {
+inline fn handle_request(st: LspServer&, req: i64) -> LspReply {
     if !source_lsp_core::valid_req(req) {
         return LspReply { ok: false, rc: 1, jsonrpc_err: -32601, phase_after: st.phase };
     }
